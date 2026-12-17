@@ -56,7 +56,7 @@ export const profile = {
     "I turn ideas into interfaces.",
     "I combine programming skills with sales experience.",
   ],
-  status: "Senior Software Engineer",
+  status: "Team Lead at Strategy",
   // Swap for your photo (e.g. /portrait.jpg). A cut-out on a dark/transparent background works best.
   portrait: asset("portrait.webp"),
   email: "pawelzajk@outlook.com",

@@ -6,7 +6,7 @@ import {
   useTransform,
 } from "motion/react";
 import { Fragment, useRef } from "react";
-import { AsciiPortrait } from "../components/AsciiPortrait";
+import { Portrait } from "../components/Portrait";
 import { Magnetic } from "../components/Magnetic";
 import { profile } from "../data/content";
 import { useTypewriter } from "../hooks/useTypewriter";
@@ -147,9 +147,9 @@ export function Hero() {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1.4, ease: easeOutExpo }}
         >
-          <AsciiPortrait
+          <Portrait
             src={profile.portrait}
-            label={`ASCII portrait of ${profile.name}`}
+            label={`Portrait of ${profile.name}`}
             className="mx-auto aspect-[4/5] w-[min(50vw,17rem)] md:w-full md:max-w-[25rem]"
           />
         </motion.div>
